@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800"
+    aria-label="Lullock: a slow rotating ring of eight soft petals. Swap petals to settle them into dusk order; as they settle the room dims and the hum quiets, and the session ends with a breathing cue."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div id="fallback" hidden>
+    <h1>Lullock</h1>
+    <p>A slow bedtime puzzle. Turn the ring, settle the petals into dusk order,
+    and let the room dim around you. It needs JavaScript and a canvas to play.</p>
+  </div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
